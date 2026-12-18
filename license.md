@@ -190,4 +190,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Once Human · Updated 2026-12-17 · Shared under the MIT License*
+*Once Human · Updated 2026-12-18 · Shared under the MIT License*
